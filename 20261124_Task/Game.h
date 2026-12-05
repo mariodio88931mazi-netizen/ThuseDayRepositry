@@ -1,4 +1,11 @@
 #pragma once
-class Game
-{};
+#include "EnemyManager.h"
 
+class Game
+{
+private:
+    EnemyManager enemyManager;
+
+public:
+    void Run();
+};
